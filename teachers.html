@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Management | Bright Future Academy</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header"><h1>Bright Future Academy</h1><nav aria-label="Main navigation">
+    <a href="index.html">Dashboard</a><a href="students.html">Students</a><a href="teachers.html" aria-current="page">Teachers</a><a href="attendance.html">Attendance</a><a href="grades.html">Grades</a>
+  </nav></header>
+  <main class="container">
+    <div class="page-heading"><h2>Teacher Management</h2><p>Register and manage teachers and their teaching subjects.</p></div>
+    <section class="form-card"><h2>Register New Teacher</h2>
+      <form id="teacherForm">
+        <div class="form-group"><label for="teacherName">Full name</label><input type="text" id="teacherName" maxlength="100" required></div>
+        <div class="form-group"><label for="teacherSubject">Subject</label><input type="text" id="teacherSubject" maxlength="80" placeholder="e.g. Mathematics" required></div>
+        <div class="form-group"><label for="teacherPhone">Phone number</label><input type="tel" id="teacherPhone" maxlength="20" placeholder="Optional contact number"></div>
+        <button type="submit" class="btn">Register Teacher</button><p id="teacherMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="student-list teacher-list"><h2>Registered Teachers</h2>
+      <div class="search-box"><label class="sr-only" for="searchTeacher">Search teachers</label><input type="search" id="searchTeacher" placeholder="Search by teacher name, ID or subject"></div>
+      <div id="teachersContainer" class="records-grid" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="js/teachers.js"></script>
+</body>
+</html>

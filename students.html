@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management | Bright Future Academy</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Bright Future Academy</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Dashboard</a><a href="students.html" aria-current="page">Students</a>
+      <a href="teachers.html">Teachers</a><a href="attendance.html">Attendance</a><a href="grades.html">Grades</a>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="page-heading"><h2>Student Management</h2><p>Register and manage students from Grade 7 to Grade 12.</p></div>
+    <section class="form-card">
+      <h2>Register New Student</h2>
+      <form id="studentForm">
+        <div class="form-group"><label for="studentName">Full name</label><input type="text" id="studentName" maxlength="100" required></div>
+        <div class="form-row">
+          <div class="form-group"><label for="studentAge">Age</label><input type="number" id="studentAge" min="5" max="100" required></div>
+          <div class="form-group"><label for="studentGender">Gender</label><select id="studentGender" required><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option></select></div>
+        </div>
+        <div class="form-group"><label for="studentGrade">Class</label><select id="studentGrade" required><option value="">Select class</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select></div>
+        <div class="form-group"><label for="studentPhone">Phone number</label><input type="tel" id="studentPhone" maxlength="20" placeholder="Optional contact number"></div>
+        <button type="submit" class="btn">Register Student</button>
+        <p id="formMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="student-list">
+      <h2>Registered Students</h2>
+      <div class="search-box"><label class="sr-only" for="searchStudent">Search students</label><input type="search" id="searchStudent" placeholder="Search by name, ID or class"></div>
+      <div id="studentsContainer" class="records-grid" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="js/student.js"></script>
+</body>
+</html>

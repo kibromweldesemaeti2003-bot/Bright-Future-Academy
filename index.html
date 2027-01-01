@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Bright Future Academy</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header"><h1>Bright Future Academy</h1><nav aria-label="Main navigation">
+    <a href="index.html" aria-current="page">Dashboard</a><a href="students.html">Students</a><a href="teachers.html">Teachers</a><a href="attendance.html">Attendance</a><a href="grades.html">Grades</a>
+  </nav></header>
+  <main class="dashboard">
+    <div class="page-heading"><h2>School Management Dashboard</h2><p>Welcome to Bright Future Academy's school management system.</p></div>
+    <section class="statistics" aria-label="School statistics">
+      <article class="stat-card"><h3>Total Students</h3><p id="totalStudents">0</p></article>
+      <article class="stat-card"><h3>Total Teachers</h3><p id="totalTeachers">0</p></article>
+      <article class="stat-card"><h3>Male Students</h3><p id="maleStudents">0</p></article>
+      <article class="stat-card"><h3>Female Students</h3><p id="femaleStudents">0</p></article>
+      <article class="stat-card"><h3>Classes</h3><p id="totalClasses">0</p></article>
+      <article class="stat-card"><h3>Attendance Records</h3><p id="totalAttendance">0</p></article>
+      <article class="stat-card"><h3>Examination Results</h3><p id="totalGrades">0</p></article>
+      <article class="stat-card"><h3>Average Mark</h3><p id="averageMark">—</p></article>
+    </section>
+    <section class="quick-links"><h2>Quick Access</h2><div class="quick-link-grid">
+      <a class="quick-link" href="students.html"><strong>Student Management</strong><span>Register, search, edit and remove students.</span></a>
+      <a class="quick-link" href="teachers.html"><strong>Teacher Management</strong><span>Register and manage teachers.</span></a>
+      <a class="quick-link" href="attendance.html"><strong>Attendance Management</strong><span>Record and review daily attendance.</span></a>
+      <a class="quick-link" href="grades.html"><strong>Grades Management</strong><span>Record and review subject marks.</span></a>
+    </div></section>
+    <p class="notice">This learning project stores data in this browser using localStorage. It does not provide secure user accounts or shared multi-device storage.</p>
+  </main>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

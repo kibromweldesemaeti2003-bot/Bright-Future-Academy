@@ -1,0 +1,51 @@
+/* Bright Future Academy - shared styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background: #f4f7fb; color: #263238; line-height: 1.6; }
+.header { background: #173b65; color: #fff; padding: 18px 7%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+.header h1, .header h2 { font-size: 1.45rem; }
+.header nav { display: flex; flex-wrap: wrap; gap: 18px; }
+.header nav a { color: #fff; text-decoration: none; padding: 5px 0; border-bottom: 2px solid transparent; }
+.header nav a:hover, .header nav a[aria-current="page"] { color: #f5c542; border-bottom-color: #f5c542; }
+.container { width: 86%; max-width: 1120px; margin: 38px auto 60px; }
+.dashboard { width: 86%; max-width: 1120px; margin: 42px auto 60px; }
+.page-heading { margin-bottom: 25px; }
+.page-heading h2 { margin-bottom: 5px; color: #173b65; }
+.form-card, .teacher-list { background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,.07); max-width: 720px; }
+.form-card h2, .student-list h2, .teacher-list h2 { margin-bottom: 20px; color: #173b65; }
+.form-group { display: flex; flex-direction: column; flex: 1; margin-bottom: 17px; }
+.form-group label { font-weight: 600; margin-bottom: 6px; }
+.form-group input, .form-group select, .search-box input { width: 100%; padding: 11px 12px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #263238; font: inherit; }
+.form-group input:focus, .form-group select:focus, .search-box input:focus { outline: 2px solid #377bc5; outline-offset: 1px; border-color: #377bc5; }
+.form-row { display: flex; gap: 18px; }
+.btn, .delete-btn { display: inline-block; border: 0; border-radius: 6px; padding: 10px 17px; color: #fff; font-size: 14px; cursor: pointer; margin: 8px 8px 0 0; }
+.btn { background: #2468aa; }
+.btn:hover { background: #174b80; }
+.delete-btn { background: #c0392b; }
+.delete-btn:hover { background: #922b21; }
+.message { margin-top: 13px; min-height: 1.5em; }
+.message.success { color: #187344; }
+.message.error { color: #b42318; }
+.student-list { margin-top: 38px; }
+.search-box { max-width: 520px; margin-bottom: 18px; }
+.records-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 15px; }
+.student-record { background: #fff; padding: 19px; border-radius: 9px; border-left: 4px solid #2468aa; box-shadow: 0 2px 8px rgba(0,0,0,.05); overflow-wrap: anywhere; }
+.student-record h3 { color: #173b65; margin-bottom: 8px; }
+.student-record p { margin: 5px 0; }
+.teacher-list { max-width: none; }
+.filter-row { display: flex; flex-wrap: wrap; align-items: end; gap: 18px; }
+.filter-row .search-box { flex: 1 1 280px; margin-bottom: 17px; }
+.form-group.compact { flex: 0 1 220px; }
+.statistics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin: 28px 0 38px; }
+.stat-card { background: #fff; padding: 22px 16px; text-align: center; border-radius: 10px; box-shadow: 0 2px 9px rgba(0,0,0,.07); }
+.stat-card h3 { color: #596579; font-size: .95rem; margin-bottom: 8px; }
+.stat-card p { color: #1769aa; font-size: 1.9rem; font-weight: 700; overflow-wrap: anywhere; }
+.quick-links h2 { margin-bottom: 16px; color: #173b65; }
+.quick-link-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.quick-link { display: flex; flex-direction: column; gap: 5px; background: #fff; color: #263238; text-decoration: none; padding: 20px; border-radius: 9px; border: 1px solid #e1e8f0; box-shadow: 0 2px 8px rgba(0,0,0,.04); }
+.quick-link:hover { border-color: #2468aa; transform: translateY(-1px); }
+.quick-link strong { color: #1769aa; }
+.quick-link span { color: #596579; font-size: .93rem; }
+.notice { margin-top: 28px; padding: 14px 16px; border-left: 4px solid #d6a323; background: #fff9e8; color: #665018; border-radius: 5px; font-size: .92rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 800px) { .statistics { grid-template-columns: repeat(2, minmax(0, 1fr)); } .header { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 600px) { .container, .dashboard { width: 92%; margin-top: 25px; } .header { padding: 17px 4%; } .header nav { gap: 12px; } .form-card, .teacher-list { padding: 20px; } .form-row, .quick-link-grid { flex-direction: column; display: flex; gap: 0; } .statistics { gap: 10px; } .stat-card { padding: 16px 8px; } .stat-card p { font-size: 1.5rem; } }
